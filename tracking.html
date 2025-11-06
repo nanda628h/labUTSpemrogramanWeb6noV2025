@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking - Toko Buku Online</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/logo.svg">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.svg" alt="Logo" class="logo">
+        <h1>Tracking Pengiriman</h1>
+        <a href="dashboard.html">← Dashboard</a>
+        <button id="darkModeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <main class="tracking">
+        <div class="search">
+            <input type="text" id="noDO" placeholder="Masukkan Nomor DO (contoh: DO12345)">
+            <button id="cariTracking">Cari</button>
+        </div>
+
+        <div id="hasilTracking" style="display:none;">
+            <h2>Detail Pengiriman</h2>
+            <p>Nama Pemesan: <span id="namaPemesan"></span></p>
+            <p>Ekspedisi: JNE Reguler</p>
+            <p>Tanggal Kirim: 06 Nov 2025</p>
+            <p>Jenis Paket: Paket Buku</p>
+            <p>Total Pembayaran: <span id="totalBayar"></span></p>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+                <span id="progressText">0%</span>
+            </div>
+            <p id="statusText" style="font-weight:bold;"></p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Buku - Toko Buku Online</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/logo.svg">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.svg" alt="Logo" class="logo">
+        <h1>Katalog Buku</h1>
+        <a href="dashboard.html">← Dashboard</a>
+        <button id="darkModeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <main class="stok-page">
+        <div class="toolbar">
+            <button id="tambahBuku">+ Tambah Buku Baru</button>
+            <input type="text" id="cariBuku" placeholder="Cari judul atau pengarang...">
+        </div>
+
+        <table id="tabelBuku">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Cover</th>
+                    <th>Judul Buku</th>
+                    <th>Pengarang</th>
+                    <th>Harga</th>
+                    <th>Stok</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tbodyBuku"></tbody>
+        </table>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
